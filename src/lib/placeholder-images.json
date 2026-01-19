@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A person working out in a modern gym.",
+      "imageUrl": "https://images.unsplash.com/photo-1606170750739-460f27c2d30d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmaXRuZXNzJTIwd29ya291dHxlbnwwfHx8fDE3Njg3NTEwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness workout"
+    },
+    {
+      "id": "program-weight-loss",
+      "description": "Healthy food and a measuring tape.",
+      "imageUrl": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoZWFsdGh5JTIwZGlldHxlbnwwfHx8fDE3Njg4MDYyMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy diet"
+    },
+    {
+      "id": "program-muscle-gain",
+      "description": "A person lifting weights.",
+      "imageUrl": "https://images.unsplash.com/photo-1589579234096-25cb6b83e021?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2VpZ2h0JTIwbGlmdGluZ3xlbnwwfHx8fDE3Njg3ODAxMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "weight lifting"
+    },
+    {
+      "id": "program-cardio",
+      "description": "A person running on a treadmill.",
+      "imageUrl": "https://images.unsplash.com/photo-1669806954505-936e77929af6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxydW5uaW5nJTIwdHJlYWRtaWxsfGVufDB8fHx8MTc2ODY5MjYzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running treadmill"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "A smiling person's face.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbWlsaW5nJTIwcGVyc29ufGVufDB8fHx8MTc2ODcwNzYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling person"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Another smiling person's face.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFwcHklMjBmYWNlfGVufDB8fHx8MTc2ODgwNjIyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy face"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "A third smiling person's face.",
+      "imageUrl": "https://images.unsplash.com/photo-1556745753-b2904692b3cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYXRpc2ZpZWQlMjBjdXN0b21lcnxlbnwwfHx8fDE3Njg3NTYzMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "satisfied customer"
+    },
+    {
+      "id": "blog-1",
+      "description": "A healthy smoothie bowl.",
+      "imageUrl": "https://images.unsplash.com/photo-1590301157284-ab2f8707bdc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbW9vdGhpZSUyMGJvd2x8ZW58MHx8fHwxNzY4ODA2MjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smoothie bowl"
+    },
+    {
+      "id": "blog-2",
+      "description": "A person doing yoga at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1636619297905-54f124aa90b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx5b2dhJTIwc3VucmlzZXxlbnwwfHx8fDE3Njg3NTczOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga sunrise"
+    },
+    {
+      "id": "blog-3",
+      "description": "A pair of running shoes on a path.",
+      "imageUrl": "https://images.unsplash.com/photo-1597892657493-6847b9640bac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxydW5uaW5nJTIwc2hvZXN8ZW58MHx8fHwxNzY4NzM5OTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoes"
+    }
+  ]
 }

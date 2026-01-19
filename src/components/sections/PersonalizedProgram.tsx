@@ -76,7 +76,7 @@ export function PersonalizedProgram() {
       <div className="container">
         <div className="grid md:grid-cols-2 gap-12 items-start">
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold font-headline">Your Personal AI Trainer</h2>
+            <h2 className="text-3xl md:text-4xl font-bold">Your Personal AI Trainer</h2>
             <p className="mt-4 text-lg text-muted-foreground">
               Answer a few questions and our AI will generate a custom workout plan tailored just for you. Get started on the right track, right now.
             </p>
@@ -167,7 +167,7 @@ export function PersonalizedProgram() {
                     <Loader2 className="h-12 w-12 animate-spin text-primary" />
                   </div>
                 ) : generatedProgram ? (
-                  <div className="text-sm whitespace-pre-wrap font-body leading-relaxed text-foreground">
+                  <div className="text-sm whitespace-pre-wrap leading-relaxed text-foreground">
                     {generatedProgram}
                   </div>
                 ) : (

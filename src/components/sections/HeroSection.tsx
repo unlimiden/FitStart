@@ -20,7 +20,7 @@ export function HeroSection() {
       )}
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 max-w-4xl mx-auto px-4">
-        <h1 className="text-4xl md:text-6xl font-extrabold font-headline tracking-tight drop-shadow-md">
+        <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight drop-shadow-md">
           Forge Your Path to Peak Fitness
         </h1>
         <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto text-primary-foreground/90 drop-shadow-sm">

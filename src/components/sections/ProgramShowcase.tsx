@@ -2,6 +2,8 @@ import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Dumbbell, HeartPulse, Bike } from "lucide-react";
+import Link from "next/link";
+import { Button } from "../ui/button";
 
 const programs = [
   {
@@ -31,7 +33,7 @@ export function ProgramShowcase() {
     <section id="programs" className="py-16 md:py-24">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Explore Our Programs</h2>
+          <h2 className="text-3xl md:text-4xl font-bold">Explore Our Programs</h2>
           <p className="mt-4 text-lg text-muted-foreground">
             Find the perfect plan to match your fitness goals. Each program is crafted by experts to deliver results.
           </p>
@@ -55,7 +57,7 @@ export function ProgramShowcase() {
                 )}
                 <CardHeader className="flex-row items-center gap-4">
                   {program.icon}
-                  <CardTitle className="font-headline">{program.title}</CardTitle>
+                  <CardTitle className="font-bold">{program.title}</CardTitle>
                 </CardHeader>
                 <CardContent className="flex-grow">
                   <p className="text-muted-foreground">{program.description}</p>
@@ -63,6 +65,11 @@ export function ProgramShowcase() {
               </Card>
             );
           })}
+        </div>
+        <div className="text-center mt-12">
+            <Button asChild variant="outline" size="lg">
+                <Link href="/services">View All Services</Link>
+            </Button>
         </div>
       </div>
     </section>

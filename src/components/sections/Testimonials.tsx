@@ -42,7 +42,7 @@ export function Testimonials() {
     <section className="py-16 md:py-24 bg-card">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Success Stories</h2>
+          <h2 className="text-3xl md:text-4xl font-bold">Success Stories</h2>
           <p className="mt-4 text-lg text-muted-foreground">
             Hear from our members who have transformed their lives with FitStart.
           </p>
@@ -78,7 +78,7 @@ export function Testimonials() {
                         <blockquote className="text-muted-foreground flex-grow italic">
                           "{testimonial.quote}"
                         </blockquote>
-                        <p className="mt-4 font-bold font-headline text-primary">{testimonial.name}</p>
+                        <p className="mt-4 font-bold text-primary">{testimonial.name}</p>
                       </CardContent>
                     </Card>
                   </div>

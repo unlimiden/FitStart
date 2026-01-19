@@ -32,7 +32,7 @@ export function BlogTeaser() {
     <section className="py-16 md:py-24">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">From Our Blog</h2>
+          <h2 className="text-3xl md:text-4xl font-bold">From Our Blog</h2>
           <p className="mt-4 text-lg text-muted-foreground">
             Get the latest fitness tips, nutrition advice, and wellness strategies from our experts.
           </p>
@@ -43,7 +43,7 @@ export function BlogTeaser() {
             return (
               <Card key={post.title} className="flex flex-col overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                 {image && (
-                  <Link href="#" className="block" aria-label={`Read more about ${post.title}`}>
+                  <Link href="/blog" className="block" aria-label={`Read more about ${post.title}`}>
                     <div className="relative h-56 w-full">
                       <Image
                         src={image.imageUrl}
@@ -57,8 +57,8 @@ export function BlogTeaser() {
                   </Link>
                 )}
                 <CardHeader>
-                  <CardTitle className="font-headline text-xl leading-snug">
-                    <Link href="#" className="hover:text-primary transition-colors">{post.title}</Link>
+                  <CardTitle className="font-bold text-xl leading-snug">
+                    <Link href="/blog" className="hover:text-primary transition-colors">{post.title}</Link>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="flex-grow">
@@ -73,7 +73,7 @@ export function BlogTeaser() {
         </div>
         <div className="text-center mt-12">
             <Button asChild variant="outline" size="lg">
-                <Link href="#">Read More Articles</Link>
+                <Link href="/blog">Read More Articles</Link>
             </Button>
         </div>
       </div>

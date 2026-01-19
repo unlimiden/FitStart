@@ -7,7 +7,7 @@ export function Footer() {
       <div className="container py-8 flex flex-col md:flex-row items-center justify-between gap-4">
         <div className="flex items-center space-x-2">
           <Dumbbell className="h-6 w-6 text-primary" />
-          <span className="font-bold font-headline">FitStart</span>
+          <span className="font-bold">FitStart</span>
         </div>
         <p className="text-sm text-muted-foreground">
           © {new Date().getFullYear()} FitStart. All rights reserved.

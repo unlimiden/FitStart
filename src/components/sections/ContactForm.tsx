@@ -21,11 +21,11 @@ export function ContactForm() {
   };
 
   return (
-    <section id="contact" className="py-16 md:py-24 bg-card">
+    <section className="py-16 md:py-24 bg-card">
       <div className="container">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="max-w-md">
-            <h2 className="text-3xl md:text-4xl font-bold font-headline">Get in Touch</h2>
+            <h2 className="text-3xl md:text-4xl font-bold">Get in Touch</h2>
             <p className="mt-4 text-lg text-muted-foreground">
               Have questions about our programs or need a consultation? We're here to help you on your fitness journey.
             </p>

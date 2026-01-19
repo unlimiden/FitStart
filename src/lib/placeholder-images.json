@@ -3,97 +3,97 @@
     {
       "id": "hero-background",
       "description": "A person working out in a modern gym, symbolizing strength and determination.",
-      "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXRuZXNzfGVufDB8fHx8MTc2OTM5MjQwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438",
       "imageHint": "fitness workout"
     },
     {
       "id": "about-main",
       "description": "The bright and modern interior of the FitStart gym, ready for members.",
-      "imageUrl": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxneW18ZW58MHx8fHwxNzY5Mzg4ODQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f",
       "imageHint": "modern gym"
     },
     {
       "id": "team-member-1",
       "description": "Portrait of John Carter, a confident fitness coach.",
-      "imageUrl": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWxlJTIwZml0bmVzcyUyMHRyYWluZXJ8ZW58MHx8fHwxNzY5Mzg4OTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1",
       "imageHint": "male trainer"
     },
     {
       "id": "team-member-2",
       "description": "Portrait of Michelle Rodriguez, a friendly nutritionist.",
-      "imageUrl": "https://images.unsplash.com/photo-1543287714-46a2a4924f31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxudXRyaXRpb25pc3R8ZW58MHx8fHwxNzY5Mzg5MDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1543287714-46a2a4924f31",
       "imageHint": "female nutritionist"
     },
     {
       "id": "team-member-3",
       "description": "Portrait of Alex Chen, a calm yoga instructor.",
-      "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx5b2dhfGVufDB8fHx8MTc2OTM4OTEyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b",
       "imageHint": "yoga instructor"
     },
     {
       "id": "program-weight-loss",
       "description": "A collection of healthy foods including fresh fruits, vegetables, and lean protein.",
-      "imageUrl": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWFsdGh5JTIwZm9vZHxlbnwwfHx8fDE3NjkzOTI0NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1498837167922-ddd27525d352",
       "imageHint": "healthy food"
     },
     {
       "id": "program-muscle-gain",
       "description": "A person performing a deadlift with a barbell in a gym.",
-      "imageUrl": "https://images.unsplash.com/photo-1581009137052-c40971b432e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3ZWlnaHQlMjB0cmFpbmluZ3xlbnwwfHx8fDE3NjkzOTI0ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1581009137052-c40971b432e3",
       "imageHint": "weight training"
     },
     {
       "id": "program-cardio",
       "description": "A woman running outdoors on a sunny day.",
-      "imageUrl": "https://images.unsplash.com/photo-1587955259310-a2de352a9a95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxydW5uaW5nJTIwb3V0ZG9vcnN8ZW58MHx8fHwxNzY5MzkyNTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1587955259310-a2de352a9a95",
       "imageHint": "outdoor running"
     },
     {
       "id": "testimonial-1",
       "description": "A smiling woman with curly hair, looking happy and healthy.",
-      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdHxlbnwwfHx8fDE3NjkzOTI1NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
       "imageHint": "happy woman"
     },
     {
       "id": "testimonial-2",
       "description": "A smiling man with a beard, looking satisfied.",
-      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb3J0cmFpdHxlbnwwfHx8fDE3NjkzOTI1NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
       "imageHint": "satisfied man"
     },
     {
       "id": "testimonial-3",
       "description": "A smiling person with glasses, exuding confidence.",
-      "imageUrl": "https://images.unsplash.com/photo-1554151228-14d9def656e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb3J0cmFpdHxlbnwwfHx8fDE3NjkzOTI1NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1554151228-14d9def656e4",
       "imageHint": "confident person"
     },
     {
       "id": "blog-1",
       "description": "A colorful and healthy meal prep container with quinoa and vegetables.",
-      "imageUrl": "https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWFsJTIwcHJlcHxlbnwwfHx8fDE3NjkzOTI2MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1511690656952-34342bb7c2f2",
       "imageHint": "meal prep"
     },
     {
       "id": "blog-2",
       "description": "A person stretching in their living room in the morning light.",
-      "imageUrl": "https://images.unsplash.com/photo-1589550340927-3130836940a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3JuaW5nJTIwc3RyZXRjaHxlbnwwfHx8fDE3NjkzOTI2NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1589550340927-3130836940a6",
       "imageHint": "morning stretch"
     },
     {
       "id": "blog-3",
       "description": "Close-up of a person tying their running shoes.",
-      "imageUrl": "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxydW5uaW5nJTIwc2hvZXN8ZW58MHx8fHwxNzY5MzkyNjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a",
       "imageHint": "running shoes"
     },
     {
       "id": "coach-denzel-otunga",
       "description": "Portrait of Denzel Otunga, a professional fitness coach.",
-      "imageUrl": "https://images.unsplash.com/photo-1548690312-e3b507d8c110?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxlJTIwZml0bmVzcyUyMGNvYWNofGVufDB8fHx8MTcyMDQ1MjM3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1548690312-e3b507d8c110",
       "imageHint": "male fitness coach"
     },
     {
       "id": "coach-jesse-obora",
       "description": "Portrait of Jesse Obora, a professional yoga instructor.",
-      "imageUrl": "https://images.unsplash.com/photo-1591343395914-55a5429a1b9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmZW1hbGUlMjB5b2dhJTIwaW5zdHJ1Y3RvcnxlbnwwfHx8fDE3MjA0NTI0MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1591343395914-55a5429a1b9d",
       "imageHint": "female yoga instructor"
     }
   ]

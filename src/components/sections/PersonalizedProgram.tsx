@@ -59,11 +59,15 @@ export function PersonalizedProgram() {
     try {
       const result = await generatePersonalizedProgram(values);
       setGeneratedProgram(result.programSchedule);
-    } catch (error) {
+    } catch (error: any) {
       console.error("Failed to generate program:", error);
+      let description = "Failed to generate your personalized program. Please try again.";
+      if (error?.message?.includes('503') || error?.message?.includes('overloaded')) {
+        description = "The AI model is currently busy. Please try again in a moment.";
+      }
       toast({
         title: "Error",
-        description: "Failed to generate your personalized program. Please try again.",
+        description: description,
         variant: "destructive",
       });
     } finally {
